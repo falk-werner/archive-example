@@ -5,7 +5,7 @@ RUN apt update && apt install -y --no-install-recommends \
     ca-certificates \
     git \
     openssh-client \
-    gnupg \
+    gnupg2 \
     build-essential \
     pkg-config \
     cmake \

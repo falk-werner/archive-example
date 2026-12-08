@@ -3,13 +3,7 @@
         "dockerfile": "Dockerfile",
         "context": ".."
     },
-    "remoteUser": "ubuntu",
-    "mounts": [{
-        "source": "${localEnv:HOME}/.ssh",
-        "target": "/home/user/.ssh",
-        "type": "bind"
-    }],
-    
+    "remoteUser": "ubuntu",    
     "customizations": {
         "vscode": {
             "extensions": [
